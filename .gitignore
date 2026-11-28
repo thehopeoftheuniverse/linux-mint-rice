@@ -1,7 +1,8 @@
-# Ignore personal secrets, Python caches, local backups, and generated screenshots
+# Ignore personal secrets, Python caches, local backups, build output, and generated screenshots
 .DS_Store
 __pycache__/
 *.pyc
+build/
 backups/
 screenshots/
 *.ovpn
