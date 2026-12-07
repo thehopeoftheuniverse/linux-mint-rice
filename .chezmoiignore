@@ -2,6 +2,17 @@
 .config/zsh/.zcompdump*
 .config/zsh/.histfile
 
+# Repository-only files: docs, tooling and install/rollback scripts.
+# These live in the git repo; they are not dotfiles and must not be copied to $HOME.
+README.md
+SHORTCUTS.md
+tools
+tools/**
+check.sh
+tune.sh
+install-debian.sh
+revert.sh
+
 {{- $role := index . "role" | default "desktop" -}}
 
 {{- if ne .role "desktop" }}
