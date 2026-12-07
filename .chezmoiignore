@@ -19,6 +19,7 @@
 .config/xsettingsd/**
 .config/kitty/**
 .icons/**
+.config/xfce4/**
 
 # Desktop utilities and graphical assets
 .config/imv/**

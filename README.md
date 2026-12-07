@@ -65,6 +65,8 @@ To roll back to your exact pre-install configs:
 | Maximize (Keep Top Bar) / Fullscreen | `Super + Shift + M` / `Super + Shift + F` |
 | Focus / Move Window / Kill | `Super + H/J/K/L` / `Super + Shift + H/J/K/L` / `Super + Q` |
 
+The exhaustive, auto-generated list — i3 (including resize mode), kitty, tmux, Yazi, Neovim, rofi, the XFCE fallback session and Polybar mouse actions — is in **[SHORTCUTS.md](SHORTCUTS.md)**. Regenerate it with `python3 tools/generate-shortcuts.py` after changing a binding.
+
 ## Maintenance & Checks
 
 - `~/.config/scripts/ui/doctor.sh` — verify binaries, fonts, symlinks, and `i3 -C`
